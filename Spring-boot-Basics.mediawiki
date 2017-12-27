@@ -1,0 +1,37 @@
+
+Spring Boot Basics  -> Auto Dependency + Auto Configuration + Embedded Tomcat or Jetty
+
+Steps to follow to develop Spring boot application : 
+
+1. Spring boot starter parent 
+   <parent>
+    <groupId>org.springframework.boot</groupId>
+    <artifactId>spring-boot-starter-parent</artifactId>
+    <version>1.4</version>
+   </parent>
+
+2. Spring boot web
+
+ <Dependency>
+    <groupId>org.springframework.boot</groupId>
+    <artifactId>spring-boot-starter-web</artifactId>
+   </Dependency>
+
+3. Update Java version in pom.xml --  
+
+<properties>
+   <java.version>1.8</java.version>
+</properties>
+
+4. 
+@SpringBootApplication  --- > Enables AutoConfiguration
+public class BusinessApplication extends SpringBootServletInitializer {
+    public static void main(String args[]) {
+       ApplicationContext context = SpringApplication.run(BusinessApplication.class,args);
+}
+
+
+References : 
+https://www.journaldev.com/8611/spring-boot-interview-questions
+http://www.baeldung.com/spring-boot-start
+https://www.youtube.com/watch?v=PSP1-2cN7vM&list=PLBBog2r6uMCRzaJqr-uUC8gakwSxkPSBh
