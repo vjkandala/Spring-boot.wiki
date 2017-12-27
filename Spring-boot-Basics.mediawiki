@@ -20,7 +20,7 @@ Steps to follow to develop Spring boot application :
 3. Update Java version in pom.xml --  
 
 <properties>
-   <java.version>1.8</java.version>
+<java.version>1.8</java.version>
 </properties>
 
 4. 
