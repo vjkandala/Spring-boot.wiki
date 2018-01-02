@@ -25,14 +25,18 @@ Steps to follow to develop Spring boot application :
 
 4. 
 @SpringBootApplication  --- > Enables AutoConfiguration
+
 @ComponentScan("")  ---> Required this if your bean is in different package
+
 public class BusinessApplication extends SpringBootServletInitializer {
     public static void main(String args[]) {
        ApplicationContext context = SpringApplication.run(BusinessApplication.class,args);
 }
-
-
 References : 
 https://www.journaldev.com/8611/spring-boot-interview-questions
 http://www.baeldung.com/spring-boot-start
 https://www.youtube.com/watch?v=PSP1-2cN7vM&list=PLBBog2r6uMCRzaJqr-uUC8gakwSxkPSBh
+
+@EnableAutoConfiguration - Intelligently enables beans available in the class path and we can exclude the beans via @Exclude annotation.
+
+https://docs.spring.io/autorepo/docs/spring-boot/1.1.8.RELEASE/api/org/springframework/boot/autoconfigure/EnableAutoConfiguration.html
