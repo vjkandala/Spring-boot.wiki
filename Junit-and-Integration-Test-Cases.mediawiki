@@ -12,7 +12,6 @@ MessageDAO messageDao;
 
 @Test
 public void testMessage(){}
-
 }
 //End of class
 
@@ -26,7 +25,8 @@ public EntityManager getEntityManager(){
 }
 }//End of Class
 
-@ContextConfiguration(loader = AnnotationConfigContextLoader.class, Classes = IntegrationConfiguration.class)
+@ContextConfiguration(loader = AnnotationConfigContextLoader.class, 
+Classes = IntegrationConfiguration.class)
 @RunWith(SpringJunitRunner.class)
 class MessageTestIntegration{
 
