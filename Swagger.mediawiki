@@ -26,3 +26,9 @@ Dependency is Difference :
 </dependency>
 
 http://www.baeldung.com/swagger-2-documentation-for-spring-rest-api
+
+https://dzone.com/articles/spring-boot-restful-api-documentation-with-swagger
+
+@Api - Main
+@ApiResponse - Response
+@ApiOperation - On top of the Method
