@@ -15,4 +15,5 @@ https://www.youtube.com/watch?v=FkA1k0WgAFw&list=PLq3uEqRnr_2HAlJ4C8rvU3jcO6gTyq
 * * info.app.java.target=1.8
 * * info.app.of.app=user management
 * * management.endpoints.web.path=/user -- change url (localhost:8080/user) earlier it was localhost:8080/actuator
+* * management.endpoints.enable-by-default = false - disable all end points
 
