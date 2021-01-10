@@ -17,4 +17,6 @@ https://www.youtube.com/watch?v=FkA1k0WgAFw&list=PLq3uEqRnr_2HAlJ4C8rvU3jcO6gTyq
 * * management.endpoints.web.path=/user -- change url (localhost:8080/user) earlier it was localhost:8080/actuator
 * * management.endpoints.enable-by-default = false - disable all end points
 * * management.endpoints.web.exposure.include=* (Displays all endpoitns)
+* Writing custom end point(https://www.youtube.com/watch?v=-HucZaTR9EA&list=PLq3uEqRnr_2HAlJ4C8rvU3jcO6gTyqNzZ&index=2&ab_channel=GreenLearner)
+
 
