@@ -9,3 +9,10 @@ https://www.youtube.com/watch?v=FkA1k0WgAFw&list=PLq3uEqRnr_2HAlJ4C8rvU3jcO6gTyq
 
 * Monitor and Interact with our application
 * context path (https://localhost:8080/actuator) - by default - health and info is displayed
+* * management.endpoint.health.show-details=always(displays complete health)
+* * info.app.encoding=UTF-8 (Display Info)
+* * info.app.java.source=1.8
+* * info.app.java.target=1.8
+* * info.app.of.app=user management
+* * management.endpoints.web.path=/user
+
